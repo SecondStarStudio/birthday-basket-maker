@@ -22,10 +22,12 @@ Long names shrink automatically to fit, and the page warns you if the letters ge
 
 - Size: about 176 x 118 x 89 mm, plus two handles that swing up and down
 - 0.12 mm layers, 0.4 mm nozzle, Generic PLA in two colors, set up for a Bambu Lab H3C
-- About 10 hours 45 minutes and about 155 g of filament
+- Solid (100% infill) so it holds up to small children playing with it
+- A long print: plan on more than 10 hours and roughly 200 to 220 g of filament. Your slicer will show the exact numbers.
 - No supports needed
 - The name and border are set into the wall on both sides, and the flat tops are ironed so they come out smooth
-- To fit the handles, put one peg in first, then flex the other side in
+- The handles press lightly against the rim so they stay in. To fit them, put one peg in first, then squeeze the other side in.
+- The handle pegs are small. Leave the handles off for children under 3.
 
 ## Credits and license
 
